@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024">
+  <!-- Aligned to the sockets in velvet-moth.png. -->
+  <defs>
+    <radialGradient id="ember" cx="54%" cy="59%" r="57%">
+      <stop stop-color="#ff492b"/>
+      <stop offset=".32" stop-color="#d20a15"/>
+      <stop offset=".7" stop-color="#7e0311" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#50000d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path id="eye" fill="url(#ember)" d="M701 304Q704 287 730 285Q752 284 755 300Q755 320 726 328Q701 334 701 304Z"/>
+  <use href="#eye" transform="translate(1536) scale(-1 1)"/>
+</svg>

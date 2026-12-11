@@ -1,0 +1,17 @@
+{
+    "id": "a49d52b5-29bb-41d6-a93f-0ebf4c54847e",
+    "scriptName": "[BB] blood and velvet divider",
+    "findRegex": "/(^|\\r?\\n)[\\t ]*\\*{3,}[\\t ]*(?=\\r?\\n|$)/g",
+    "replaceString": "$1<div data-bb-skin=\"velvet\" class=\"bb-brass-divider\" role=\"separator\"><span aria-hidden=\"true\"></span></div>",
+    "trimStrings": [],
+    "placement": [
+        2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+}

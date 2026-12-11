@@ -531,6 +531,7 @@ const bbModuleStyles = {
         { id: "dusty_rose", name: "Пыльная роза", files: ["styles/regex-[bb]_clocks_(dusty_rose_textured).json"] },
         { id: "silver", name: "Хроники Сильвера", files: ["styles/regex-[bb]_silver_clocks.json"] },
         { id: "brass_and_wax", name: "Латунь и сургуч", files: ["styles/regex-[bb]_brass_and_wax_clocks.json"] },
+        { id: "blood_and_velvet", name: "Кровь и бархат", files: ["styles/regex-[bb]_blood_and_velvet_clocks.json"] },
     ],
     transitions: [
         { id: defaultStyleId, name: "Классическое стекло" },
@@ -568,6 +569,15 @@ const bbModuleStyles = {
                 "styles/regex-[bb]_brass_and_wax_stylized_divider.json",
                 "styles/regex-[bb]_brass_and_wax_transitions_single.json",
                 "styles/regex-[bb]_brass_and_wax_transitions_paired.json",
+            ],
+        },
+        {
+            id: "blood_and_velvet",
+            name: "Кровь и бархат",
+            files: [
+                "styles/regex-[bb]_blood_and_velvet_stylized_divider.json",
+                "styles/regex-[bb]_blood_and_velvet_transitions_single.json",
+                "styles/regex-[bb]_blood_and_velvet_transitions_paired.json",
             ],
         },
     ],

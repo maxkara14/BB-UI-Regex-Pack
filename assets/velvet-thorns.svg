@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <g id="thorn" fill="#851627">
+    <path d="M0 0h46C22 2 17 10 13 20Q16 6 29 2H2v27q4-13 18-16C10 17 2 22 0 46Z"/>
+    <path d="M2 2Q14 5 11 14Q9 7 2 2M2 2Q5 14 14 11Q7 9 2 2M17 3Q13 4 14 9L11 5ZM3 17Q4 13 9 14L5 11Z"/>
+    <path d="M13 13l4-1-2 3-3 2Z" fill="#dd4456"/>
+    <path d="M3 36Q5 17 24 11M36 3Q17 5 11 24" fill="none" stroke="#a72839" stroke-width=".8"/>
+  </g>
+  <use href="#thorn" transform="translate(100 0) scale(-1 1)"/>
+  <use href="#thorn" transform="translate(0 100) scale(1 -1)"/>
+  <use href="#thorn" transform="translate(100 100) scale(-1)"/>
+</svg>

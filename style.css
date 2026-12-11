@@ -780,3 +780,205 @@
 .mes_text .custom-bb-brass-insert-text > :last-child {
     margin-bottom: 0;
 }
+
+/* Кровь и бархат shares the Brass & Wax layout and motion. */
+.mes_text [data-bb-skin="velvet"]:is(.custom-bb-brass-state, .custom-bb-brass-scene, .custom-bb-brass-insert) {
+    --SmartThemeEmColor: #c9c3c6;
+    --SmartThemeQuoteColor: #efbabe;
+    --SmartThemeUnderlineColor: #e2c6cb;
+    color: #e5e1e3;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #090809;
+    border-color: #56121d;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.mes_text .custom-bb-brass-state[data-bb-skin="velvet"] {
+    border-color: #352c30;
+    border-radius: 5px;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-clock {
+    background: linear-gradient(110deg, #151214, #050505 65%);
+    color: #dedade;
+    outline-color: #dfa2ab;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-clock:hover {
+    background: linear-gradient(110deg, #281116, #0c090a 65%);
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-time {
+    color: #fffafa;
+}
+
+.mes_text [data-bb-skin="velvet"] :is(.custom-bb-brass-date, .custom-bb-brass-place, .custom-bb-brass-weather)::before {
+    background: linear-gradient(135deg, #fb5967, #900619 65%);
+    width: 0.4em;
+    height: 0.4em;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-weather > span {
+    filter: grayscale(1);
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-details {
+    background: linear-gradient(120deg, #160e11, #080708);
+    border-color: #621523;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-detail + .custom-bb-brass-detail {
+    border-color: #ffffff14;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-details dt,
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-caption {
+    color: #dc959f;
+}
+
+.mes_text .custom-bb-brass-scene[data-bb-skin="velvet"] {
+    background: url("./assets/brass-paper.png"), linear-gradient(135deg, #121113, #070607 72%);
+    background-blend-mode: luminosity;
+    padding-block: 1.5em;
+}
+
+.mes_text .custom-bb-brass-scene[data-bb-skin="velvet"]::before {
+    inset: -1px;
+    border: solid transparent;
+    border-width: clamp(24px, 6vw, 46px);
+    border-image: url("./assets/velvet-thorns.svg") 46;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-heading {
+    background: none;
+    border: 0;
+    padding-bottom: 0;
+    margin-bottom: 1.2em;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-heading-text {
+    padding-block: 0.35em 0.65em;
+    background: linear-gradient(90deg, #ad102b, transparent) bottom / 100% 1px no-repeat;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-kind {
+    color: #e05368;
+    font-family: Georgia, serif;
+    letter-spacing: 0.24em;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-title {
+    color: #f4eff1;
+    font-family: Georgia, serif;
+    font-weight: 500;
+}
+
+/* Keep the existing seal markup. The body and hinged wings share one grid cell. */
+.mes_text [data-bb-skin="velvet"].custom-bb-brass-scene .custom-bb-brass-heading {
+    --bb-moth: url("./assets/velvet-moth.png");
+    grid-template-columns: clamp(4.2rem, 12vw, 6.5rem) minmax(0, 1fr);
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal,
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-heading::before {
+    grid-area: 1 / 1;
+    aspect-ratio: 3 / 2;
+    width: 100%;
+    pointer-events: none;
+    user-select: none;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal {
+    position: relative;
+    background: none;
+    animation: none;
+    filter: none;
+    pointer-events: auto;
+    cursor: default;
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-heading::before {
+    content: "";
+    z-index: 1;
+    background: var(--bb-moth) center / contain no-repeat;
+    clip-path: polygon(25% 0, 75% 0, 75% 14%, 62% 14%, 61% 25%, 57% 29%, 57% 36%,
+        58.7% 46%, 57.6% 56%, 58.2% 61%, 58.2% 70%, 56% 100%, 44% 100%, 41.8% 70%, 41.8% 61%, 42.4% 56%, 41.3% 46%,
+        43% 36%, 43% 29%, 39% 25%, 38% 14%, 25% 14%);
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal::before,
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--bb-moth) center / contain no-repeat;
+    transform-origin: 43% 32%;
+    clip-path: polygon(0 14%, 36% 14%, 40% 26%, 43% 29%, 43% 36%, 41.3% 46%,
+        42.4% 56%, 41.8% 61%, 41.8% 70%, 44% 100%, 0 100%);
+}
+
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal::after {
+    transform-origin: 57% 32%;
+    clip-path: polygon(100% 14%, 64% 14%, 60% 26%, 57% 29%, 57% 36%, 58.7% 46%,
+        57.6% 56%, 58.2% 61%, 58.2% 70%, 56% 100%, 100% 100%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal:is(span:hover, button.is-flying)::before,
+    .mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal:is(span:hover, button.is-flying)::after {
+        --lift: 9deg;
+        animation: bbVelvetWing 1s ease-in-out;
+    }
+
+    .mes_text [data-bb-skin="velvet"] .custom-bb-brass-seal:is(span:hover, button.is-flying)::after {
+        --lift: -9deg;
+    }
+
+    .mes_text [data-bb-skin="velvet"] .custom-bb-brass-heading::after {
+        content: "";
+        grid-area: 1 / 1;
+        width: 100%;
+        aspect-ratio: 3 / 2;
+        z-index: 2;
+        pointer-events: none;
+        /* Keep the eyes fixed while the reflection crosses the ruby below them. */
+        background:
+            url("./assets/velvet-embers.svg") center / contain no-repeat,
+            linear-gradient(145deg, transparent 17%, #fc1547a6 35%, #ffb59a 48%,
+                #ff5766 53%, #df002d99 62%, transparent 80%) 50% 35% / 11% 22% no-repeat;
+        clip-path: polygon(0 0, 100% 0, 100% 35%, 50% 35%, 50% 42%,
+            54% 50%, 55% 59%, 53% 70%, 50% 77%, 47% 70%, 45% 59%,
+            46% 50%, 50% 42%, 50% 35%, 0 35%);
+        opacity: 0;
+    }
+
+    .mes_text [data-bb-skin="velvet"] .custom-bb-brass-heading:has(.custom-bb-brass-seal:is(span:hover, button.is-flying))::after {
+        animation: bbVelvetEmbers 1s ease-in-out, bbVelvetFacet 1s linear;
+    }
+}
+
+@keyframes bbVelvetWing {
+    0%, 100% { transform: rotate(0deg); }
+    42% { transform: rotate(var(--lift)); }
+}
+
+@keyframes bbVelvetFacet {
+    0%, 26% { background-position: center, 50% 35%; }
+    84%, 100% { background-position: center, 50% 99%; }
+}
+
+@keyframes bbVelvetEmbers {
+    0%, 10%, 100% { opacity: 0; }
+    43% { opacity: 1; }
+    62% { opacity: 0.68; }
+}
+
+.mes_text .custom-bb-brass-divider[data-bb-skin="velvet"] {
+    color: #a71a32;
+}
+
+.mes_text .custom-bb-brass-insert[data-bb-skin="velvet"] {
+    border-inline-start-color: #971b30;
+    background: linear-gradient(115deg, #190d11, #090809);
+}

@@ -832,6 +832,11 @@
     border-color: #ffffff14;
 }
 
+.mes_text [data-bb-skin="velvet"] .custom-bb-brass-details dt {
+    flex-basis: 9.5em;
+    min-width: max-content;
+}
+
 .mes_text [data-bb-skin="velvet"] .custom-bb-brass-details dt,
 .mes_text [data-bb-skin="velvet"] .custom-bb-brass-caption {
     color: #dc959f;
